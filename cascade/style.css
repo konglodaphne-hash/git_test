@@ -43,3 +43,60 @@ body {
   font-weight: 800;
   font-size: 14px;
 }
+
+
+
+
+body {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.one {
+  background: pink;
+  border: 3px solid blue;
+  /* CHANGE ME */
+  padding: 32px;
+  margin: 10px;
+}
+
+.two {
+  background: lightblue;
+  border: 3px solid purple;
+  /* CHANGE ME */
+  margin-bottom: 12px;
+  margin-top: 12px;
+}
+
+.three {
+  background: peachpuff;
+  border: 3px solid brown;
+  width: 200px;
+  /* CHANGE ME */
+  padding: 40px;
+  margin-left: 350px;
+}
+
+
+
+
+body {
+  background: gray;
+  font-family: sans-serif;
+}
+
+.card {
+  width: 400px;
+  background: white;
+  margin: 16px auto;
+}
+
+.title,
+.content,
+.button-container {
+  background: dodgerblue;
+}
+
+button {
+  background: white;
+}
